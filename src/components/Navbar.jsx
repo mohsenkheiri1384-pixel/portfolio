@@ -31,7 +31,7 @@ export default function Navbar() {
             alt={config.brandName}
             className="navbar-logo"
           />
-          <span className="navbar-brand-text">{config.brandName}</span>
+         <span className="navbar-brand-text">{config.brandName} KHEIRI </span>
         </a>
         <div className="navbar-links">
           {links.map((link) => (
